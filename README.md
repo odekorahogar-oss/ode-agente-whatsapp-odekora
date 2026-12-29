@@ -1,6 +1,6 @@
 # Ode · Agente autónomo de WhatsApp para Odekora
 
-**Proyecto Final · AI Automation (Coderhouse, comisión 97445)**
+**Proyecto Final · AI Automation (Coderhouse, comisión 97445)**<br>
 Autora: Marisol Vargas · Odekora, cortinas roller a medida en La Serena y Coquimbo (Chile)
 
 Ode es un agente de IA que responde por WhatsApp las dudas de los clientes de Odekora. Antes de contestar, busca en una base de conocimiento armada con las páginas del sitio odekora.cl, que vive en Supabase y se consulta con RAG. Cada conversación queda registrada en el CRM interno de la empresa. Si la IA falla, el cliente igual recibe una respuesta y al equipo le llega una alerta.
@@ -85,7 +85,19 @@ El prompt completo está en el nodo `Ode · Agente con RAG`. Sus reglas principa
 | "¿Me reparan una cortina y me hacen descuento?" | No inventa: aclara que no hacen reparaciones y deriva a Marisol. |
 | Mensaje enviado desde ManyChat (prueba con un contacto real) | `200 OK`, con la respuesta mapeada en `ode_respuesta`. |
 
-Las capturas están en [`/capturas`](capturas).
+### Capturas
+
+**Carga de la base de conocimiento:** 21 páginas → 153 chunks en Supabase
+![Ingesta en Supabase](capturas/01_ingesta_supabase.jpg)
+
+**Chat de prueba:** el agente consulta la base antes de responder
+![Chat de prueba con RAG](capturas/02_chat_prueba_rag.jpg)
+
+**Ejecución real desde WhatsApp:** todos los nodos en verde, incluido el registro en el CRM
+![Ejecución del flujo de WhatsApp](capturas/03_ejecucion_whatsapp_n8n.jpg)
+
+**Automatización en ManyChat:** palabra clave → solicitud externa a n8n → mensaje con `{ode_respuesta}`
+![Flujo en ManyChat](capturas/04_flujo_manychat.jpg)
 
 ## 6. Local vs. cloud
 
