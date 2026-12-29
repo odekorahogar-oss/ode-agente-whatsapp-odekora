@@ -99,8 +99,7 @@ El prompt completo está en el nodo `Ode · Agente con RAG`. Sus reglas principa
 **Automatización en ManyChat:** palabra clave → solicitud externa a n8n → mensaje con `{ode_respuesta}`
 ![Flujo en ManyChat](capturas/04_flujo_manychat.jpg)
 
-**Panel interno (CRM):** la tarjeta *Conversaciones de Ode* muestra las conversaciones reales y los casos derivados
-![Conversaciones de Ode en el CRM](capturas/05_panel_crm_conversaciones.jpg)
+**Panel interno (CRM):** la tarjeta *Conversaciones de Ode*, en el Inicio del panel, muestra las últimas conversaciones, cuántas hubo en la semana y cuáles se derivaron a una persona. No se incluye captura para no publicar datos de clientes.
 
 ## 6. Local vs. cloud
 
