@@ -99,6 +99,9 @@ El prompt completo está en el nodo `Ode · Agente con RAG`. Sus reglas principa
 **Automatización en ManyChat:** palabra clave → solicitud externa a n8n → mensaje con `{ode_respuesta}`
 ![Flujo en ManyChat](capturas/04_flujo_manychat.jpg)
 
+**Panel interno (CRM):** la tarjeta *Conversaciones de Ode* muestra las conversaciones reales y los casos derivados
+![Conversaciones de Ode en el CRM](capturas/05_panel_crm_conversaciones.jpg)
+
 ## 6. Local vs. cloud
 
 | | Local (n8n self-hosted) | Cloud (lo elegido) |
@@ -147,6 +150,6 @@ Además de las horas, Ode responde de noche y los fines de semana (cuando antes 
 
 ## 10. Próximos pasos
 
-- Tarjeta *Conversaciones de Ode* en el panel interno, con las preguntas más frecuentes y los casos derivados.
+- Agregar a la tarjeta del panel un resumen semanal de las preguntas más frecuentes.
 - Pasar de la palabra clave `#ode` a atender las preguntas generales dentro del bot principal de cotización.
 - Recargar la base de conocimiento automáticamente cada semana para que siga al día con el sitio.
